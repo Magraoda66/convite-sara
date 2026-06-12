@@ -1,0 +1,115 @@
+ARQUIVO: index.html
+
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Convite Especial para Sara ❤️</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="hearts"></div>
+<div id="cats"></div>
+
+<div class="app">
+
+```
+<div class="card" id="step1">
+    <h1>❤️ Oi Sara ❤️</h1>
+
+    <p>
+        Tenho uma pergunta muito importante para você...
+    </p>
+
+    <button class="btn" onclick="nextStep(2)">
+        Continuar
+    </button>
+</div>
+
+<div class="card hidden" id="step2">
+    <h1>✨ Sara ✨</h1>
+
+    <p>Você aceita sair comigo?</p>
+
+    <div class="buttons">
+        <button class="btn" onclick="nextStep(3)">
+            Sim ❤️
+        </button>
+
+        <button id="noBtn" class="btn ghost">
+            Não 😅
+        </button>
+    </div>
+</div>
+
+<div class="card hidden" id="step3">
+    <h2>📅 Escolha uma data</h2>
+
+    <input type="date" id="date">
+
+    <button class="btn" onclick="nextStep(4)">
+        Próximo
+    </button>
+</div>
+
+<div class="card hidden" id="step4">
+    <h2>⏰ Escolha um horário</h2>
+
+    <input type="time" id="time">
+
+    <button class="btn" onclick="nextStep(5)">
+        Próximo
+    </button>
+</div>
+
+<div class="card hidden" id="step5">
+    <h2>🍽️ O que você gostaria de comer?</h2>
+
+    <select id="food">
+        <option>🍔 Hambúrguer</option>
+        <option>🍣 Sushi</option>
+        <option>🍝 Massas</option>
+        <option>🍕 Pizza</option>
+        <option>🍰 Doces</option>
+    </select>
+
+    <button class="btn" onclick="finishInvite()">
+        Confirmar ❤️
+    </button>
+</div>
+
+<div class="card hidden" id="step6">
+    <h1>🎉 Encontro Confirmado 🎉</h1>
+
+    <div id="result"></div>
+
+    <p>
+        Estou ansioso para te ver ❤️
+    </p>
+</div>
+```
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+const numero = "5511994922696";
+
+const mensagem =
+`❤️ Sara aceitou o encontro!
+
+📅 Data: ${date}
+⏰ Horário: ${time}
+🍽️ Comida: ${food}`;
+
+window.open(
+`https://wa.me/${numero}?text=${encodeURIComponent(mensagem)}`,
+'_blank'
+);
